@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.1.1](https://github.com/barstown/packer-ansible-ee/compare/1.1.0...1.1.1) (2026-12-04)
+
+
+### Continuous Integration
+
+* **github-action:** Update action jdx/mise-action (v5.3.0 ➔ v5.4.0) ([#152](https://github.com/barstown/packer-ansible-ee/issues/152)) ([30fc70d](https://github.com/barstown/packer-ansible-ee/commit/30fc70deda0453366009d6c68d01618c394fb1ce))
+* **github-action:** Update action jdx/mise-action (v5.4.0 ➔ v5.5.0) ([#156](https://github.com/barstown/packer-ansible-ee/issues/156)) ([a3989cd](https://github.com/barstown/packer-ansible-ee/commit/a3989cd19e7653b0f91218ad6143e12f2db29d8a))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#154](https://github.com/barstown/packer-ansible-ee/issues/154)) ([76166ae](https://github.com/barstown/packer-ansible-ee/commit/76166ae99f47c2136ac65d55d220198a1767bfa2))
+* **mise:** Update tool aqua:evilmartians/lefthook (2.2.4 ➔ 2.3.1) ([#159](https://github.com/barstown/packer-ansible-ee/issues/159)) ([cedd49d](https://github.com/barstown/packer-ansible-ee/commit/cedd49d568373541f12198a36e076c284e5c9886))
+* **mise:** Update tool uv (0.13.10 ➔ 0.13.11) ([#155](https://github.com/barstown/packer-ansible-ee/issues/155)) ([ae36329](https://github.com/barstown/packer-ansible-ee/commit/ae36329056dc8e755908d8a9677301b8f2841950))
+* **mise:** Update tool uv (0.13.11 ➔ 0.13.12) ([#157](https://github.com/barstown/packer-ansible-ee/issues/157)) ([778272a](https://github.com/barstown/packer-ansible-ee/commit/778272a4d1efc34e49038f633b704a76ef0c13e5))
+* **mise:** Update tool uv (0.13.12 ➔ 0.13.13) ([#158](https://github.com/barstown/packer-ansible-ee/issues/158)) ([327fe61](https://github.com/barstown/packer-ansible-ee/commit/327fe6174deb4bc414d9df95c281b7fa6ea7c91c))
+
 ## [1.1.0](https://github.com/barstown/packer-ansible-ee/compare/1.0.3...1.1.0) (2026-11-26)
 
 
