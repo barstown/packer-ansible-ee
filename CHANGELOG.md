@@ -1,5 +1,44 @@
 # Changelog
 
+## [1.2.0](https://github.com/barstown/packer-ansible-ee/compare/1.1.0...1.2.0) (2026-12-21)
+
+
+### Features
+
+* **mise:** Update tool uv (0.13.17 ➔ 0.14.0) ([#174](https://github.com/barstown/packer-ansible-ee/issues/174)) ([44c9f77](https://github.com/barstown/packer-ansible-ee/commit/44c9f77894a67252648df2f2e24a68899d3eda65))
+
+
+### Continuous Integration
+
+* **github-action:** Update action actions/create-github-app-token (v3.4.0 ➔ v3.5.0) ([#176](https://github.com/barstown/packer-ansible-ee/issues/176)) ([a8a2bca](https://github.com/barstown/packer-ansible-ee/commit/a8a2bcac6eecac6cf695f6bfeab037a0c91974b7))
+* **github-action:** Update action googleapis/release-please-action (v5.0.0 ➔ v5.0.1) ([#163](https://github.com/barstown/packer-ansible-ee/issues/163)) ([35eea29](https://github.com/barstown/packer-ansible-ee/commit/35eea29d89ee283dcc9e7d2234afb29d6dbcb294))
+* **github-action:** Update action googleapis/release-please-action (v5.0.1 ➔ v5.0.2) ([#164](https://github.com/barstown/packer-ansible-ee/issues/164)) ([f629c74](https://github.com/barstown/packer-ansible-ee/commit/f629c740945ed5d3fd6a2a386063c6bc7deee70a))
+* **github-action:** Update action googleapis/release-please-action (v5.0.2 ➔ v5.0.3) ([#170](https://github.com/barstown/packer-ansible-ee/issues/170)) ([f828bba](https://github.com/barstown/packer-ansible-ee/commit/f828bbaca39fd6edaa557615c9ac07abf3eb23f9))
+* **github-action:** Update action googleapis/release-please-action (v5.0.3 ➔ v5.0.4) ([#175](https://github.com/barstown/packer-ansible-ee/issues/175)) ([11e9790](https://github.com/barstown/packer-ansible-ee/commit/11e979088b6810e81c4feccc789ac8cb5924b4de))
+* **github-action:** Update action jdx/mise-action (v5.3.0 ➔ v5.4.0) ([#152](https://github.com/barstown/packer-ansible-ee/issues/152)) ([30fc70d](https://github.com/barstown/packer-ansible-ee/commit/30fc70deda0453366009d6c68d01618c394fb1ce))
+* **github-action:** Update action jdx/mise-action (v5.4.0 ➔ v5.5.0) ([#156](https://github.com/barstown/packer-ansible-ee/issues/156)) ([a3989cd](https://github.com/barstown/packer-ansible-ee/commit/a3989cd19e7653b0f91218ad6143e12f2db29d8a))
+* **github-action:** Update action jdx/mise-action (v5.5.0 ➔ v5.6.0) ([#162](https://github.com/barstown/packer-ansible-ee/issues/162)) ([8fa2441](https://github.com/barstown/packer-ansible-ee/commit/8fa24414073a74ba463efd6b37a529198bc1c189))
+* **github-action:** Update action jdx/mise-action (v5.6.0 ➔ v5.6.1) ([#167](https://github.com/barstown/packer-ansible-ee/issues/167)) ([0aab707](https://github.com/barstown/packer-ansible-ee/commit/0aab707c1804ec2211c9fed326e37bc5e3064b61))
+* **github-action:** Update action jdx/mise-action (v5.6.1 ➔ v5.6.2) ([#172](https://github.com/barstown/packer-ansible-ee/issues/172)) ([df1ab08](https://github.com/barstown/packer-ansible-ee/commit/df1ab08473ff07a89a412017987cfd5ad15a3d8b))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#154](https://github.com/barstown/packer-ansible-ee/issues/154)) ([76166ae](https://github.com/barstown/packer-ansible-ee/commit/76166ae99f47c2136ac65d55d220198a1767bfa2))
+* **deps:** lock file maintenance ([#160](https://github.com/barstown/packer-ansible-ee/issues/160)) ([d3e4ff5](https://github.com/barstown/packer-ansible-ee/commit/d3e4ff56136bc12660c3b5c2634623af3e9fb6fb))
+* **deps:** lock file maintenance ([#168](https://github.com/barstown/packer-ansible-ee/issues/168)) ([edf11f9](https://github.com/barstown/packer-ansible-ee/commit/edf11f9852f4bad3afe6693ab7d4498ad4b74ada))
+* **deps:** lock file maintenance ([#177](https://github.com/barstown/packer-ansible-ee/issues/177)) ([ee8525a](https://github.com/barstown/packer-ansible-ee/commit/ee8525add8eec9510a31a18a9e616cf4fd06f36c))
+* **mise:** Update tool aqua:evilmartians/lefthook (2.2.4 ➔ 2.3.1) ([#159](https://github.com/barstown/packer-ansible-ee/issues/159)) ([cedd49d](https://github.com/barstown/packer-ansible-ee/commit/cedd49d568373541f12198a36e076c284e5c9886))
+* **mise:** Update tool aqua:evilmartians/lefthook (2.3.1 ➔ 2.3.2) ([#161](https://github.com/barstown/packer-ansible-ee/issues/161)) ([bb44609](https://github.com/barstown/packer-ansible-ee/commit/bb44609d5086488bc54f9bd06fbcca676c9148bf))
+* **mise:** Update tool aqua:evilmartians/lefthook (2.3.2 ➔ 2.3.3) ([#169](https://github.com/barstown/packer-ansible-ee/issues/169)) ([e8857ff](https://github.com/barstown/packer-ansible-ee/commit/e8857ff09d29b4d6971ed4acc4b3876837378c99))
+* **mise:** Update tool uv (0.13.10 ➔ 0.13.11) ([#155](https://github.com/barstown/packer-ansible-ee/issues/155)) ([ae36329](https://github.com/barstown/packer-ansible-ee/commit/ae36329056dc8e755908d8a9677301b8f2841950))
+* **mise:** Update tool uv (0.13.11 ➔ 0.13.12) ([#157](https://github.com/barstown/packer-ansible-ee/issues/157)) ([778272a](https://github.com/barstown/packer-ansible-ee/commit/778272a4d1efc34e49038f633b704a76ef0c13e5))
+* **mise:** Update tool uv (0.13.12 ➔ 0.13.13) ([#158](https://github.com/barstown/packer-ansible-ee/issues/158)) ([327fe61](https://github.com/barstown/packer-ansible-ee/commit/327fe6174deb4bc414d9df95c281b7fa6ea7c91c))
+* **mise:** Update tool uv (0.13.13 ➔ 0.13.14) ([#165](https://github.com/barstown/packer-ansible-ee/issues/165)) ([89735fb](https://github.com/barstown/packer-ansible-ee/commit/89735fb12f801c9396cebadeb33880254df776c8))
+* **mise:** Update tool uv (0.13.14 ➔ 0.13.15) ([#166](https://github.com/barstown/packer-ansible-ee/issues/166)) ([26cd447](https://github.com/barstown/packer-ansible-ee/commit/26cd447dc4e583c8e88a6a91125998e90aea492c))
+* **mise:** Update tool uv (0.13.15 ➔ 0.13.16) ([#171](https://github.com/barstown/packer-ansible-ee/issues/171)) ([4635797](https://github.com/barstown/packer-ansible-ee/commit/4635797f59381f68acd9a588090d9b75f0bad825))
+* **mise:** Update tool uv (0.13.16 ➔ 0.13.17) ([#173](https://github.com/barstown/packer-ansible-ee/issues/173)) ([8bacd8b](https://github.com/barstown/packer-ansible-ee/commit/8bacd8b502582c35cdde19e0372e4bc2aceee130))
+
 ## [1.1.0](https://github.com/barstown/packer-ansible-ee/compare/1.0.3...1.1.0) (2026-11-26)
 
 
