@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.2.1](https://github.com/barstown/packer-ansible-ee/compare/1.2.0...1.2.1) (2026-12-30)
+
+
+### Continuous Integration
+
+* **github-action:** Update action jdx/mise-action (v5.6.2 ➔ v5.7.0) ([#178](https://github.com/barstown/packer-ansible-ee/issues/178)) ([4f38a2a](https://github.com/barstown/packer-ansible-ee/commit/4f38a2a41f662977395cc9c09bbc118f4795d542))
+* **github-action:** Update action jdx/mise-action (v5.7.0 ➔ v5.8.0) ([#180](https://github.com/barstown/packer-ansible-ee/issues/180)) ([45d46ba](https://github.com/barstown/packer-ansible-ee/commit/45d46ba94cd0c9d54b677d2fc896f062f41ce5de))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#181](https://github.com/barstown/packer-ansible-ee/issues/181)) ([4d545ec](https://github.com/barstown/packer-ansible-ee/commit/4d545ec801ea216b1031c7548aa6975410affe57))
+* **mise:** Update tool aqua:zizmorcore/zizmor (1.33.1 ➔ 1.34.0) ([#182](https://github.com/barstown/packer-ansible-ee/issues/182)) ([e52ac56](https://github.com/barstown/packer-ansible-ee/commit/e52ac56fdd8206bb4e063fc44a23c5e761e1d8cd))
+
 ## [1.2.0](https://github.com/barstown/packer-ansible-ee/compare/1.1.0...1.2.0) (2026-12-21)
 
 
