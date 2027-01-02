@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.2](https://github.com/barstown/packer-ansible-ee/compare/1.2.1...1.2.2) (2027-01-02)
+
+
+### Continuous Integration
+
+* **github-action:** Update action jdx/mise-action (v5.8.0 ➔ v5.9.0) ([#183](https://github.com/barstown/packer-ansible-ee/issues/183)) ([5444116](https://github.com/barstown/packer-ansible-ee/commit/544411694a7db971d7905218256313d46bd1f89e))
+* **github-action:** Update action jdx/mise-action (v5.9.0 ➔ v5.9.1) ([#185](https://github.com/barstown/packer-ansible-ee/issues/185)) ([5d8c56d](https://github.com/barstown/packer-ansible-ee/commit/5d8c56daba2aa8c85d90a46291696bf5dfa3ce68))
+
 ## [1.2.1](https://github.com/barstown/packer-ansible-ee/compare/1.2.0...1.2.1) (2026-12-30)
 
 
